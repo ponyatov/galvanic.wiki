@@ -1,2 +1,2 @@
 # galvanic
-## metaLization runtime framework
+## `metaL`ization runtime framework
